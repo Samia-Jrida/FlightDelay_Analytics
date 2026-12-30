@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data (jamais de donnees volumineuses dans Git : elles vivent dans MinIO)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+*.zip
+*.parquet
+
+# Spark / Delta
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+
+# MLflow
+mlruns/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exception : exports de dashboards Superset (petits fichiers, sans donnees ni mot de passe)
+!dashboards/superset/*.zip
+.venv-ml/
